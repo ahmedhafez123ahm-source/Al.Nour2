@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact AL NOUR and send us your questions and feedback.">
+
+    <title>Contact Us | AL NOUR</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                <img src="../images/university-logo.png" alt="University Logo">
+                <h1>AL NOUR</h1>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="majors.html">Explore Majors</a></li>
+                <li><a href="resources.html">Learning Hub</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><button type="button" id="theme-btn">Dark Mode</button></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="contact-hero">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question or suggestion?
+                We would love to hear from you.
+                Send us a message and let's connect.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Information -->
+
+        <section class="contact-intro">
+
+            <h2>Contact AL NOUR</h2>
+
+            <p>
+                AL NOUR is designed to help CSE students
+                explore academic programs and discover
+                useful learning resources.
+
+                Your feedback helps us improve the website.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Content -->
+
+        <section class="contact-container">
+
+
+            <!-- Contact Information -->
+
+            <aside class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <p>
+                    You can contact the website developer
+                    through the following platforms.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <h3>Developer</h3>
+
+                    <p>Ahmed EzzEldin</p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h3>WhatsApp</h3>
+
+                    <a href="https://wa.me/201024332910"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        01024332910
+                    </a>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h3>Facebook</h3>
+
+                    <a href="https://www.facebook.com/ahmed.ezz.193726"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My Facebook Profile
+                    </a>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h3>Website</h3>
+
+                    <p>AL NOUR | CSE Guide</p>
+
+                </div>
+
+
+            </aside>
+
+
+            <!-- Contact Form -->
+
+            <section class="contact-form-section">
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Fill in the form below to share
+                    your questions or feedback.
+                </p>
+
+
+                <form id="contact-form" method="post" novalidate>
+
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="fullname">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required>
+                        <small class="error"></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required>
+                        <small class="error"></small>
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter a password"
+                            minlength="8"
+                            required>
+                        <small class="error"></small>
+
+                    </div>
+
+
+                    <!-- Age -->
+
+                    <div class="form-group">
+
+                        <label for="age">Age</label>
+
+                        <input
+                            type="number"
+                            id="age"
+                            name="age"
+                            min="16"
+                            max="100"
+                            placeholder="Enter your age">
+
+                    </div>
+
+
+                    <!-- Date -->
+
+                    <div class="form-group">
+
+                        <label for="date">Date</label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date">
+
+                    </div>
+
+
+                    <!-- Gender -->
+
+                    <div class="form-group">
+
+                        <label>Gender</label>
+
+                        <div class="radio-group">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="male">
+                                Male
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="female">
+                                Female
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Interests -->
+
+                    <div class="form-group">
+
+                        <label>Your Interests</label>
+
+                        <div class="checkbox-group">
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interests"
+                                    value="programming">
+                                Programming
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interests"
+                                    value="artificial-intelligence">
+                                Artificial Intelligence
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interests"
+                                    value="computer-engineering">
+                                Computer Engineering
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interests"
+                                    value="web-development">
+                                Web Development
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Department -->
+
+                    <div class="form-group">
+
+                        <label for="department">
+                            Choose Your Department
+                        </label>
+
+                        <select id="department" name="department">
+
+                            <option value="">Select a Department</option>
+
+                            <option value="cs">Computer Science (CS)</option>
+
+                            <option value="ce">Computer Engineering (CE)</option>
+
+                            <option value="ais">Artificial Intelligence Science (AIS)</option>
+
+                            <option value="aie">Artificial Intelligence Engineering (AIE)</option>
+
+                            <option value="bdi">Biomedical Informatics (BDI)</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required></textarea>
+                        <small class="error"></small>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+                    <p id="form-success"></p>
+
+
+                </form>
+
+            </section>
+
+
+        </section>
+
+
+        <!-- Extra Section -->
+
+        <section class="contact-cta">
+
+            <h2>Thank You for Visiting AL NOUR</h2>
+
+            <p>
+                Your journey in technology starts with
+                curiosity, learning, and practice.
+            </p>
+
+            <a href="index.html" class="btn">
+                Back to Home
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-section developer-info">
+
+                <h3>About Developer</h3>
+
+                <img src="../images/ahmed.jpg"
+                     alt="Ahmed EzzEldin"
+                     class="developer-photo">
+
+                <h4>Ahmed EzzEldin</h4>
+
+                <p>
+                    CSE Student | Technology Enthusiast |
+                    Web Developer
+                </p>
+
+                <p>Designed and developed by Ahmed EzzEldin.</p>
+
+            </div>
+
+
+            <div class="footer-section">
+
+                <h3>Contact Me</h3>
+
+                <p>WhatsApp:</p>
+
+                <a href="https://wa.me/201024332910"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    01024332910
+                </a>
+
+                <p>Facebook:</p>
+
+                <a href="https://www.facebook.com/ahmed.ezz.193726"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    My Facebook Profile
+                </a>
+
+            </div>
+
+
+            <div class="footer-section">
+
+                <h3>Follow Me</h3>
+
+                <a href="https://www.facebook.com/ahmed.ezz.193726"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Facebook
+                </a>
+
+                <a href="https://wa.me/201024332910"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 AL NOUR | Created by Ahmed EzzEldin.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
